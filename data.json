@@ -1,0 +1,43 @@
+{
+    "services": [
+        {
+            "name": "Repara\u021bii Display",
+            "description": "Repar\u0103m display-uri sparte rapid \u0219i eficient."
+        },
+        {
+            "name": "\u00cenlocuire Baterie",
+            "description": "\u00cenlocuim baterii defecte pentru toate modelele."
+        },
+        {
+            "name": "Probleme Software",
+            "description": "Remediem probleme software \u0219i actualiz\u0103m sistemul."
+        }
+    ],
+    "contacts": [
+        {
+            "name": "Fineas Chris",
+            "email": "chrisfineas@gmail.com",
+            "message": "baterie"
+        },
+        {
+            "name": "ursescu ",
+            "email": "rusescu.ronaldo7@gmail.com",
+            "message": "ecran"
+        },
+        {
+            "name": "Fineas Chris",
+            "email": "chrisfineas@gmail.com",
+            "message": "software"
+        },
+        {
+            "name": "Fineas Chris",
+            "email": "chrisfineas@gmail.com",
+            "message": "dsadas"
+        },
+        {
+            "name": "Fineas Chris",
+            "email": "chrisfineas@gmail.com",
+            "message": "display"
+        }
+    ]
+}
